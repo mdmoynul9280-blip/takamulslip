@@ -1,0 +1,2 @@
+# No third-party packages needed.
+# booking_anun.py uses only the Python standard library.
